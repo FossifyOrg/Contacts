@@ -4,7 +4,7 @@
     <string name="address">Διεύθυνση</string>
     <string name="inserting">Εισαγωγή…</string>
     <string name="updating">Ενημέρωση…</string>
-    <string name="phone_storage">Αποθ. Τηλεφώνου</string>
+    <string name="phone_storage">Αποθηκευτικός χώρος συσκευής</string>
     <string name="phone_storage_hidden">Μνήμη τηλεφώνου (κρυφή από άλλες εφαρμογές)</string>
     <string name="company">Εταιρεία</string>
     <string name="job_position">Θέση Εργασίας</string>
@@ -38,7 +38,7 @@
     <string name="show_only_contacts_with_numbers">Προβολή όλων των Επαφών με αριθμούς τηλεφώνου</string>
     <string name="merge_duplicate_contacts">Συγχώνευση διπλών επαφών</string>
     <string name="no_favorites">Φαίνεται ότι δεν έχετε προσθέσει αγαπημένες επαφές ακόμη.</string>
-    <string name="toggle_favorite">Εναλλαγή αγαπημένου</string>
+    <string name="toggle_favorite">Εναλλαγή κατάστασης αγαπημένου</string>
     <string name="search_contacts">Αναζήτηση επαφών</string>
     <string name="search_favorites">Αναζήτηση αγαπημένων</string>
     <string name="search_groups">Αναζήτηση ομάδων</string>
@@ -50,7 +50,7 @@
     <string name="target_contact_source">Προορισμός πηγής επαφής</string>
     <string name="include_contact_sources">Συμπερίληψη πηγών επαφών</string>
     <string name="filename_without_vcf">Όνομα αρχείου (εκτός .vcf)</string>
-    <string name="dialpad">Πληκτρολόγιο</string>
+    <string name="dialpad">Πληκτρολόγιο κλήσης</string>
     <string name="add_number_to_contact">Προσθήκη αριθμού στις επαφές</string>
     <string name="prefix">Πρόθεμα</string>
     <string name="suffix">Κατάληξη</string>
@@ -79,4 +79,7 @@
     <string name="format_phone_numbers">Μορφοποίηση αριθμών τηλεφώνου</string>
     <string name="neighborhood">Αριθμός οικείας</string>
     <string name="region">Γεωγραφικό Διαμέρισμα</string>
+    <string name="show_private_contacts">Εμφάνιση ιδιωτικών επαφών στις εφαρμογές Fossify Phone, Messages και Calendar</string>
+    <string name="emails">Emails</string>
+    <string name="structured_addresses">Δομημένες διευθύνσεις (λειτουργία επεξεργασίας)</string>
 </resources>
