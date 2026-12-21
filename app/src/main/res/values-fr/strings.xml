@@ -39,7 +39,7 @@
     <string name="no_favorites">Il semble que vous n\'ayez pas encore ajouté de contacts favoris.</string>
     <string name="toggle_favorite">Ajouter/retirer des favoris</string>
     <string name="search_contacts">Recherche de contacts</string>
-    <string name="search_favorites">Rechercher des favoris</string>
+    <string name="search_favorites">Rechercher parmi les favoris</string>
     <string name="search_groups">Rechercher des groupes</string>
     <string name="import_contacts">Importer des contacts</string>
     <string name="export_contacts">Exporter des contacts</string>
