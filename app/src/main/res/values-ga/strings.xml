@@ -2,7 +2,7 @@
 <resources>
     <string name="toggle_favorite">Scoránaigh is fearr leat</string>
     <string name="search_favorites">Cuardaigh ceanáin</string>
-    <string name="search_groups">Cuardaigh grúpaí</string>
+    <string name="search_groups">Grúpaí cuardaigh</string>
     <string name="import_contacts_from_vcf_pro">Iompórtáil teagmhálaithe ó chomhad .vcf (Pro)</string>
     <string name="export_contacts">Easpórtáil teagmhálaithe</string>
     <string name="instant_messaging">Teachtaireachtaí Meandaracha (IM)</string>
@@ -56,7 +56,7 @@
     <string name="no_contacts_with_emails">Ní bhfuarthas aon teagmhálaí le ríomhphoist</string>
     <string name="no_group_participants">Tá an grúpa seo folamh</string>
     <string name="change_photo">Athraigh grianghraf</string>
-    <string name="format_phone_numbers">Formáid uimhreacha gutháin</string>
+    <string name="format_phone_numbers">Formáidigh uimhreacha gutháin</string>
     <string name="no_contacts_with_phone_numbers">Ní bhfuarthas aon teagmháil le huimhreacha gutháin</string>
     <string name="new_contact">Teagmháil nua</string>
     <string name="no_groups">Gan grúpaí</string>
